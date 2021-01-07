@@ -10,12 +10,12 @@
 
 # Meetings
 [[Meeting Minutes|Meeting Minutes]]
-# Team 1: 
+# Subsytem 1: 
 
-# Team 2: 
+# Subsystem 2: 
 
-# Team 3: 
+# Subsystem 3: 
 
-# Team 4: 
+# Subsystem 4: 
 
-# Team 5:
+# Subsystem 5:
