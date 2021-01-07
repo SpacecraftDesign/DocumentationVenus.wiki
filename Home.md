@@ -9,7 +9,7 @@
 * You will also not be constrained to working in a single team, giving everyone the opportunity to explore working on different subsystems. 
 
 # Team 1: 
-[[Meeting Minutes|Meeting Minutes]]
+[[Meeting Minutes|Meeting Minutes Team 1]]
 # Team 2: 
 
 # Team 3: 
