@@ -8,8 +8,10 @@
 * Keep in mind that your team consists of 6 people, not all fathomable satellite subsystems need to be represented. 
 * You will also not be constrained to working in a single team, giving everyone the opportunity to explore working on different subsystems. 
 
+# Meetings
+[[Meeting Minutes|Meeting Minutes]]
 # Team 1: 
-[[Meeting Minutes|Meeting Minutes Team 1]]
+
 # Team 2: 
 
 # Team 3: 
