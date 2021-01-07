@@ -7,7 +7,7 @@
 [[Meeting Minutes|Meeting Minutes]]
 
 
-# Your LEO Subsystems will be listed below
+# Your Venus Subsystems will be listed below
 
 * You are free to form the subsystems you think are necessary.
 * Keep in mind that your team consists of 6 people, not all fathomable satellite subsystems need to be represented. 
