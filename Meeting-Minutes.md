@@ -2,4 +2,4 @@
 Keep active subsystem questions here
 
 # Meeting Minutes
-Weekly meetings minutes should be recorded here
+Our Meeting minutes are uploaded as .txt files into the main branch of the Venus team
