@@ -17,7 +17,7 @@ Action Items:
 1. Complete Quad Chart
 
 ## January 30, 2021
-Discussion Topics - Goal of Group Work 2
+Discussion Topics:
 1. Setting up mission objectives
 2. What sensors do we need?
 3. Potential design constraints
