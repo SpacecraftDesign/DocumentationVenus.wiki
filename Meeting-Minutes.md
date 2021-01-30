@@ -38,4 +38,4 @@ Helpful Links:
 - [https://ia800501.us.archive.org/6/items/venusatmospheremajorquestionsandrequiredobservations/SanjaySLimaye.pdf](https://ia800501.us.archive.org/6/items/venusatmospheremajorquestionsandrequiredobservations/SanjaySLimaye.pdf)
 - [https://akatsuki.isas.jaxa.jp/en/mission/spacecraft/](https://akatsuki.isas.jaxa.jp/en/mission/spacecraft/)
 - [https://www.nature.com/articles/d41586-020-03258-5](https://www.nature.com/articles/d41586-020-03258-5)
-
+- [2013-2022 Planetary Science Decadal Summary](https://solarsystem.nasa.gov/science-goals/about/) - may help to find recent questions about Venus
