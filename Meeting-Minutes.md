@@ -23,9 +23,11 @@ Discussion Topics:
 3. Potential design constraints
 
 Action Items:
-1. Meeting w/ Marcus next week
-2. Familiarize w/ Venus information on Canvas page (historical context)
-3. Literature analysis to determine mission objectives (identify gaps in current missions/approaches)
+1. Familiarize w/ Venus information on Canvas page (historical context)
+2. Literature analysis to determine mission objectives (identify gaps in current missions/approaches)
+3. Nail down mission objectives by early next week
+4. Meeting w/ Marcus next week
+5. Select sensors before Friday
 
 Sensor Brainstorm:
 - Phosphene & general gas composition measurements (gas chromatography sensor)
