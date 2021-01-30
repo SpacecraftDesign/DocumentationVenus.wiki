@@ -6,7 +6,6 @@ We will meet every Friday 12 pm PST.
 Keep active subsystem questions here
 
 # Meeting Minutes
-Our Meeting minutes are uploaded as .txt files into the main branch of the Venus team
 
 ## January 22, 2021
 To Do:
