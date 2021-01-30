@@ -1,6 +1,6 @@
 # Meeting Schedule
-Team filled out this when to meet to schedule weekly meetings: [https://www.when2meet.com/?10822779-QRncr](https://www.when2meet.com/?10822779-QRncr)
-We will meet every Friday 12 pm PST
+Team filled out this when to meet to schedule weekly meetings: [https://www.when2meet.com/?10822779-QRncr](https://www.when2meet.com/?10822779-QRncr).
+We will meet every Friday 12 pm PST.
 
 # Active Questions 
 Keep active subsystem questions here
