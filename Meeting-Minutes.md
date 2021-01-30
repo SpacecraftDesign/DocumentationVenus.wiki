@@ -3,7 +3,7 @@ Team filled out this when to meet to schedule weekly meetings: [https://www.when
 We will meet every Friday 12 pm PST.
 
 # Active Questions 
-Keep active subsystem questions here
+- What are the design constraints, especially regarding mass?
 
 # Meeting Minutes
 
@@ -17,4 +17,20 @@ Action Items:
 1. Complete Quad Chart
 
 ## January 30, 2021
-INSERT NOTES HERE
+Discussion Topics - Goal of Group Work 2
+1. Setting up mission objectives
+2. What sensors do we need?
+3. Potential design constraints
+
+Action Items:
+1. Meeting w/ Marcus next week
+2. Familiarize w/ Venus information on Canvas page (historical context)
+3. Literature analysis to determine mission objectives
+
+Sensor Brainstorm:
+- Phosphene & general gas composition measurements (gas chromatography sensor)
+
+Helpful Links:
+- [https://ia800501.us.archive.org/6/items/venusatmospheremajorquestionsandrequiredobservations/SanjaySLimaye.pdf](https://ia800501.us.archive.org/6/items/venusatmospheremajorquestionsandrequiredobservations/SanjaySLimaye.pdf)
+- [https://akatsuki.isas.jaxa.jp/en/mission/spacecraft/](https://akatsuki.isas.jaxa.jp/en/mission/spacecraft/)
+
