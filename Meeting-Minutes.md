@@ -4,6 +4,8 @@ We will meet every Friday 12 pm PST.
 
 # Active Questions 
 - What are the design constraints, especially regarding mass?
+- What is our mission objective?
+- What sensors should we have?
 
 # Meeting Minutes
 
@@ -35,4 +37,5 @@ Sensor Brainstorm:
 Helpful Links:
 - [https://ia800501.us.archive.org/6/items/venusatmospheremajorquestionsandrequiredobservations/SanjaySLimaye.pdf](https://ia800501.us.archive.org/6/items/venusatmospheremajorquestionsandrequiredobservations/SanjaySLimaye.pdf)
 - [https://akatsuki.isas.jaxa.jp/en/mission/spacecraft/](https://akatsuki.isas.jaxa.jp/en/mission/spacecraft/)
+- [https://www.nature.com/articles/d41586-020-03258-5](https://www.nature.com/articles/d41586-020-03258-5)
 
