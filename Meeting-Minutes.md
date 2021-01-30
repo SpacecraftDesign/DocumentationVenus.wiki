@@ -25,7 +25,7 @@ Discussion Topics:
 Action Items:
 1. Meeting w/ Marcus next week
 2. Familiarize w/ Venus information on Canvas page (historical context)
-3. Literature analysis to determine mission objectives
+3. Literature analysis to determine mission objectives (identify gaps in current missions/approaches)
 
 Sensor Brainstorm:
 - Phosphene & general gas composition measurements (gas chromatography sensor)
