@@ -80,5 +80,5 @@ Action Items:
     - SoWhatFactor: Matthew H. and Nivedha S. 
     - EyeCandy: JJ P. 
     - Resource Section: Paul B. and Alison B. 
-2. Complete and Submit Quad Chart
+2. Submit Quad Chart
     - Austin Finn
