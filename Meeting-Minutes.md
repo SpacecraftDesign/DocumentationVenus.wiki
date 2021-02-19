@@ -82,3 +82,51 @@ Action Items:
     - Resource Section: Paul B. and Alison B. 
 2. Submit Quad Chart
     - Austin Finn
+
+## February 19, 2021
+Discussion Topics:
+
+1. Battery-Wire Distributed Power System
+    - We need 200 Watts of power- thermal problem
+    - Time to fall: 1 hour
+    -Surface Temperature: 467 C
+    -Ideal electronics operational temperature: -40 C to 100 C
+    - Uncertainty of probe orientation (fast wind speeds, tumbling, etc)
+    -Need a certain antenna? - L band perhaps?
+
+2. Interesting Thermal Control Systems:
+    - We will probably need active cooling as opposed to or in addition to passive cooling (insulation, etc.)
+         - General thermal control reference: https://www.nasa.gov/smallsat-institute/sst-soa-2020/thermal-control 
+    - Active cooling
+    - Thermoelectric cooling systems
+         -https://www.sbir.gov/node/385868 
+    -Mini cryocooler
+         -Designed to cool 100 K and below
+    -What kind of active cooling system do we need? Why do we need it? How effective is it? What is its mass?
+
+3. Communication systems:
+    - UHF (3 GHz)
+    - Omni (1 GHz)
+    - L-band transmitter antenna (120 degree range) to make up for limited control on directionality
+    - How much power do we need to link with the orbiter?
+    - Also for Orbiter to Earth communication- what power do we need? 
+    - We need a transmitter and receiver antenna with high gain and wide range, which one?
+
+4. Battery
+    - Lithium Thionyl Chloride batteries >750 Wh/kg
+    - Good for higher temperatures
+    - Tadiran SL-300 Series are the best on the market
+    - Operates from -55 to 85 \degree Celsius 
+    - Shelf life of 10 years (top of the line)
+    - Extremely low self-discharge (1%)
+    - What mass of batteries do we need?
+
+
+Action Items:
+1. Delegate Quad Chart Tasks and share Quad Chart document
+    - Thermal Control: 
+    - Batteryr: 
+    - Communication System: 
+    - ??: 
+2. Submit Quad Chart
+    - Nivedha Soundappan
